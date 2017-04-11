@@ -1,1 +1,4 @@
-Welcome to the learning wiki!
+# 生物信息入门
+## 服务器连接与基本操作
+## 如何操作一个软件
+## perl入门
