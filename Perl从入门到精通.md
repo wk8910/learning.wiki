@@ -54,3 +54,7 @@
 - 变量名称要容易理解，保证自己三个月之后能看懂
 ## perl 模块的安装 （cpanm）
 - 下载 cpanm  
+wget http://xrl.us/cpanm
+mv cpanm.1 cpanm
+chmod + x cpanm
+
