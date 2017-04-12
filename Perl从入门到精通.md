@@ -64,5 +64,6 @@ export PERL_MB_OPT="--install_base:~/perl5";
 export PERL_MM_OPT="INSTALL_BASE=~/perl5";  
 export PERL5LIB=$PERL5LIB:~/perl5/lib/perl5;   
 ~~~
-- 运行。已安装Bio::SeqIO为例：  
+- 运行。  
+以安装Bio::SeqIO为例：  
 cpanm Bio::SeqIO  
