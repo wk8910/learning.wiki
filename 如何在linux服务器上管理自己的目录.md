@@ -25,3 +25,4 @@ mkdir archive
 mv soap_assembly archive/
 ```
 
+* 文件夹和文件的命名要有确切的含义，不要有old，data，file这种没有实际意义的单词，文件要带后缀，例如fasta文件，要加.fa，gff文件要加.gff，tab格式要加.txt  
