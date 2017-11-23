@@ -31,3 +31,23 @@ R命令如下
 a=read.table("test.txt",header=T)
 ggplot(a,aes(ID,num))+geom_bar(stat="identity",width=0.7)
 ```
+
+### R基础统计
+```
+a=read.table("05.Gene.stat.pl.Exon.num.txt")
+summary(a)
+head(a)
+mean(a$V3)
+sd(a$V3)
+
+a=read.table("05.Gene.stat.pl.mRNA.len.txt",header=T) #读取有header的文件，header前面不能有#，必须和下面的列数一致
+```
+
+### density画图指令
+```
+a=read.table('sixSpecies.CDS.len.txt',header=T)
+library("ggplot2")
+pdf(file="cds_length.pdf")
+ggplot(a,aes(len,color=species))+geom_density()+xlim(0,7500)
+dev.off()
+```
