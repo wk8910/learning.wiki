@@ -26,6 +26,34 @@ cui交互的基本逻辑是
 ```
 
 ## 环境变量
+```
+export PATH=$PATH:
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:
+export C_INCLUDE_PATH=$C_INCLUDE_PATH:
+export CPLUS_INCLUDE_PATH=$CPLUS_INCLUDE_PATH:
+```
+
 ## 如何找到软件
+- google搜索  
+- github, sourceforge  
+- 优先下载二进制的版本  
+
 ## 如何编译软件
+- 常见C程序
+```
+./configure --prefix=/path/software-v1-build
+make -j 10
+make install
+```
+- 修改MakeFile中的prefix
+- 编译不成功的原因
+  - 缺少库
+```
+cannot find -lbz2 
+```
+  - boost或者gcc等版本不对
 ## 如何运行软件
+- 学会查看manual，理解参数的含义  
+- 寻找网上的案例  
+- 用小数据进行测试  
+- 用google查询错误  
